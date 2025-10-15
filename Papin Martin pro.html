@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV — Papin Martin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* bleu nuit */
+      --card:#0b1320;
+      --muted:#9aa6b2;
+      --accent:#00c48c; /* vert accent */
+      --glass: rgba(255,255,255,0.04);
+      --text:#e6eef6;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial; margin:0; background:linear-gradient(180deg,#071026 0%, #091226 60%); color:var(--text); -webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--max-width); margin:48px auto; padding:20px}
+    header{position:fixed; left:0; right:0; top:0; z-index:40; backdrop-filter:blur(6px); background:linear-gradient(180deg, rgba(11,19,32,0.7), rgba(11,19,32,0.35)); border-bottom:1px solid rgba(255,255,255,0.03)}
+    nav{display:flex; align-items:center; justify-content:space-between; max-width:var(--max-width); margin:0 auto; padding:12px 18px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .brand .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#00a8d3);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{font-size:16px;margin:0}
+    .menu{display:flex; gap:14px; align-items:center}
+    .menu a{color:var(--muted); text-decoration:none; font-size:14px; padding:8px;border-radius:8px}
+    .menu a:hover{color:var(--text); background:var(--glass)}
+    .btn-download{background:var(--accent); color:#051018; padding:8px 12px; border-radius:8px; font-weight:600; text-decoration:none}
+
+    main{padding-top:86px}
+    section{padding:56px 20px; margin:18px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; padding:22px; box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+
+    /* Accueil */
+    .hero{display:grid; grid-template-columns: 1fr 360px; gap:28px; align-items:center}
+    .hero h2{font-size:28px;margin:0 0 10px}
+    .hero p{color:var(--muted); margin:0 0 18px}
+    .photo{height:260px;border-radius:12px; background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)); display:flex; align-items:center; justify-content:center; font-weight:700}
+
+    /* compétences */
+    .skills{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+    .skill{padding:12px; border-radius:10px; background:rgba(255,255,255,0.02)}
+    .bar{height:10px; background:rgba(255,255,255,0.06); border-radius:8px; margin-top:8px}
+    .fill{height:100%; background:linear-gradient(90deg,var(--accent), #00a8d3); border-radius:8px}
+
+    /* table compétences */
+    table{width:100%; border-collapse:collapse; margin-top:8px}
+    th,td{padding:8px 10px; border-bottom:1px dashed rgba(255,255,255,0.03); text-align:left}
+    th{color:var(--muted); font-weight:600}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .menu{display:none}
+    }
+
+    /* small helpers */
+    .tiny{font-size:13px;color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center}
+    .pill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-weight:600}
+    footer{max-width:var(--max-width); margin:24px auto; color:var(--muted); font-size:13px}
+
+    /* anchor nav for mobile */
+    .hamburger{display:none}
+    @media (max-width:900px){.hamburger{display:block; color:var(--muted); cursor:pointer}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">
+        <div class="logo">NP</div>
+        <div>
+          <h1>Papin Martin</h1>
+          <div class="tiny">BTS en première année</div>
+        </div>
+      </div>
+      <div class="menu" id="menu">
+        <a href="#accueil">Accueil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#stages">Stages</a>
+        <a href="#veille">Veille</a>
+        <a href="#cv">CV</a>
+        <a href="#tableau">Tableau</a>
+        <a href="#certif">Certification</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact" class="btn-download">Contact</a>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Accueil / Profil -->
+    <section id="accueil" class="card">
+      <div class="hero">
+        <div>
+          <h2>Salutations ! On me prénomme <span style="color:var(--accent)">Martin Papin</span></h2>
+          <p>BTS SIO HEA BAUDIMONT</p>
+          <div class="row">
+            <div class="pill">Étudiant / Junior</div>
+            <div class="tiny">Disponible pour stage</div>
+          </div>
+
+          <h3 style="margin-top:18px">Description perso</h3>
+          <p class="tiny">Curieux, rigoureux et orienté résultat j'apprécie transformer des problèmes compliqués en solutions concrètes, déteste la défaite. Ait pris goût pour les architectures réseau et le développement full‑stack.</p>
+
+          <div style="margin-top:14px">
+            <a class="btn-download" href="BTS/Atelier_professionnel/CV.pdf" style="text-decoration:none">Voir mon CV</a>
+            <a class="btn-download" href="BTS/Atelier_professionnel/CV.pdf" download>Télécharger (PDF)</a>
+          </div>
+        </div>
+
+        <div class="photo">
+            <div style="font-size:12px; color:var(--muted)">Photo professionnelle</div>
+            <img src="M.jpg" alt="Photo de Martin Papin" style="width:70%; height:90%; object-fit:cover; border-radius:12px;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="card">
+      <h3>Compétences</h3>
+      <p class="tiny">Organisées en bloc Dev / Réseau / Transversales</p>
+
+      <div class="skills" style="margin-top:12px">
+        <div class="skill">
+          <strong>Dev — Backend</strong>
+          <div class="tiny">Python, Node.js, REST API, SQL</div>
+          <div class="bar"><div class="fill" style="width:99%"></div></div>
+        </div>
+        <div class="skill">
+          <strong>Dev — Frontend</strong>
+          <div class="tiny">HTML, CSS, JS, React (bases)</div>
+          <div class="bar"><div class="fill" style="width:99%"></div></div>
+        </div>
+        <div class="skill">
+          <strong>Réseau</strong>
+          <div class="tiny">TCP/IP, VLAN, routage, Wi‑Fi</div>
+          <div class="bar"><div class="fill" style="width:99%"></div></div>
+        </div>
+        <div class="skill">
+          <strong>Outils & Prod</strong>
+          <div class="tiny">Git, Docker, CI/CD (bases)</div>
+          <div class="bar"><div class="fill" style="width:99%"></div></div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:18px">Compétence en dev/réseau (détails)</h4>
+      <ul class="tiny">
+        <li>Développement : structuration MVC, tests unitaires, optimisation requêtes SQL</li>
+        <li>Réseau : diagnostic, segmentation, automatisation des tâches de maintenance</li>
+      </ul>
+    </section>
+
+    <!-- Stages (pas encore effectués) -->
+    <section id="stages" class="card">
+      <h3>Stages (pas encore effectués)</h3>
+      <p class="tiny">..................</p>
+      <ol class="tiny">
+      </ol>
+    </section>
+
+    <!-- Veille Technologique -->
+    <section id="veille" class="card">
+      <h3>Veille Technologique</h3>
+      <p class="tiny">Sujet veille : <strong>Automatisation du déploiement d'applications conteneurisées</strong></p>
+      <p class="tiny">Résumé : suivi des outils (Docker, Kubernetes, GitHub Actions), benchmark d'outils d'orchestration, automation des tests et pipeline de CI/CD pour déploiement continu.</p>
+
+      <h4 style="margin-top:12px">Sources à lire</h4>
+      <ul class="tiny">
+        <li>Documentation Docker & Kubernetes</li>
+        <li>Articles techniques sur CI/CD et GitOps</li>
+        <li>Exemples de projets open‑source pour déploiement automatisé</li>
+      </ul>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="card">
+      <h3>CV — Papin Martin</h3>
+      <p class="tiny">Résumé dans le PDF ci dessous</p>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start">
+        <div style="flex:1; min-width:260px">
+          <h4>Profil</h4>
+          <p class="tiny">BTS SIO en première année.</p>
+
+          <h4>Expériences (projets scolaires & perso)</h4>
+          <ul class="tiny">
+            <li>Projet X — API de gestion des tâches (Python, Flask, SQLite)</li>
+            <li>Projet Y — Maquette réseau et documentation (VLAN, routing)</li>
+          </ul>
+        </div>
+        <div style="width:220px">
+          <div class="tiny"><strong>Télécharger le CV :</strong></div>
+          <div style="margin-top:8px"><a class="btn-download" **href="CV.pdf"** id="cvDownload">Télécharger (PDF)</a>"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tableau des compétences (excel) -->
+    <section id="tableau" class="card">
+      <h3>Tableau des compétences (exportable)</h3>
+      <p class="tiny">............</p>
+
+      <div style="overflow:auto">
+        <table id="skillsTable">
+          <thead>
+            <tr><th>Compétence</th><th>Niveau (0‑100)</th><th>Commentaires</th></tr>
+          </thead>
+          <tbody>
+  <tr><td>Python</td><td>99</td><td>API, scripts d'automatisation</td></tr>
+  <tr><td>HTML/CSS/JS</td><td>99</td><td>Sites responsives, intégration avancée</td></tr>
+  <tr><td>Réseau (TCP/IP)</td><td>99</td><td>Diag., segmentation, routage, VLAN</td></tr>
+  <tr><td>Git</td><td>99</td><td>Gestion branches, PRs</td></tr>
+        </tbody>
+        </table>
+      </div>
+      <div style="margin-top:12px">
+        <button onclick="exportTableToCSV('competences.csv')">Exporter CSV</button>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certif" class="card">
+      <h3>Certifications</h3>
+      <ul class="tiny">
+        <li>Certification Pix (2024/2025)</li>
+        <li>Certif Mooc Anssi (29/09/2025)</li>
+        <li>Certif Cnil (14/10/2025)</li>
+      </ul>
+    </section>
+
+    <!-- Projets perso -->
+    <section id="projets" class="card">
+      <h3>Projets personnels</h3>
+      <p class="tiny">M.</p>
+      <ol class="tiny">
+        <li><strong>Mon Dashboard</strong> — Application Web pour suivre dépenses personnelles (Stack: React + Flask).</li>
+        <li><strong>Automatisation Scripts</strong> — Series de scripts Python pour backup et surveillance.</li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p class="tiny">Remplace l'email et les liens par les tiens.</p>
+      <p class="tiny">Email: <a href="mailto:lewispapin@gmail.com" style="color:var(--accent); text-decoration:none">lewispapin@gmail.com</a></p>
+      <p class="tiny">LinkedIn: <a href="#" style="color:var(--accent)">https://www.linkedin.com/in/martin-papin-46373a386/</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:var(--max-width); margin:18px auto; text-align:center">© <span id="year"></span> Papin Martin</div>
+  </footer>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function toggleMenu(){
+      const m = document.getElementById('menu');
+      if(m.style.display === 'flex') m.style.display = '';
+      else m.style.display = 'flex';
+      if(window.innerWidth < 900) m.style.flexDirection = 'column';
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+
+    // Export HTML table to CSV
+    function download(filename, text) {
+      const element = document.createElement('a');
+      element.setAttribute('href', 'data:text/csv;charset=utf-8,' + encodeURIComponent(text));
+      element.setAttribute('download', filename);
+      element.style.display = 'none';
+      document.body.appendChild(element);
+      element.click();
+      document.body.removeChild(element);
+    }
+
+    function exportTableToCSV(filename) {
+      var csv = [];
+      var rows = document.querySelectorAll('#skillsTable tr');
+      for (var i = 0; i < rows.length; i++) {
+        var cols = rows[i].querySelectorAll('td, th');
+        var row = [];
+        for (var j = 0; j < cols.length; j++)
+          row.push('"' + cols[j].innerText.replace(/"/g,'""') + '"');
+        csv.push(row.join(';'));
+      }
+      download(filename, csv.join('\n'));
+    }
+
+    // Placeholder for CV / PDF download — remplacer par le chemin réel
+    document.getElementById('cvDownload').addEventListener('click', function(e){
+      e.preventDefault();
+      alert('Remplace le lien du bouton par le chemin vers ton CV en PDF. Exemple: /assets/CV_Nom_Prenom.pdf');
+    });
+    document.getElementById('downloadPdf').addEventListener('click', function(e){
+      e.preventDefault();
+      alert('Pour générer un PDF, ouvre le menu Imprimer (Ctrl/Cmd+P) et choisis "Enregistrer en PDF".');
+    });
+  </script>
+
+</body>
+</html>
